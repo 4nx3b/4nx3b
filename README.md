@@ -18,7 +18,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,40:F9A8D4,60:F9A8D4,100:0D1117&animation=fadeIn"/>
 
 <!-- ANIME_START -->
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=20&duration=1200&pause=0&color=FCE7F3&center=true&vCenter=true&multiline=true&repeat=false&width=860&height=352&lines=%E2%9C%A6+%E2%96%B6+Firefly+Wedding+%289%2F12%29;%E2%9C%A6+%E2%96%B6+Durarara%21%21+%286%2F24%29;%E2%9C%A6+%E2%96%B6+Blue+Box+Season+2+%288%2F12%29;%E2%9C%A6+%E2%96%B6+Blast+of+Tempest+%281%2F24%29;%E2%9C%A6+%E2%96%B6+Hyouka+%282%2F22%29;%E2%9C%A6+%E2%96%B6+Oblivion+Battery+%283%2F12%29;%E2%9C%A6+%E2%96%B6+Seitokai+Yakuindomo+%282%2F13%29;%E2%9C%A6+%E2%96%B6+To+Love+Ru+Darkness+2+%281%2F12%29" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=20&duration=1200&pause=0&color=FCE7F3&center=true&vCenter=true&multiline=true&repeat=false&width=860&height=60&lines=%E2%9C%A6+%E2%96%B6+Nothing+in+watching+list" />
 <!-- ANIME_END -->
 
 [![AniList](https://img.shields.io/badge/%E2%97%88_ANILIST-0D1117?style=for-the-badge&logo=anilist&logoColor=F9A8D4)](https://anilist.co/user/zensxin/animelist)
